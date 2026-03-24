@@ -1,0 +1,12 @@
+package com.deepak.incidentclassifier;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class IncidentClassificationSystemApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(IncidentClassificationSystemApplication.class, args);
+    }
+}
